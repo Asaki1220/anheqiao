@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>安河桥 - 宋冬野</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        .player {
+            background: rgba(255,255,255,0.06);
+            backdrop-filter: blur(20px);
+            border-radius: 24px;
+            padding: 50px 45px 35px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: 0 25px 80px rgba(0,0,0,0.4);
+        }
+        .player h1 {
+            color: #e8e8e8;
+            font-size: 30px;
+            margin-bottom: 6px;
+            letter-spacing: 3px;
+        }
+        .player .artist {
+            color: #888;
+            font-size: 15px;
+            margin-bottom: 35px;
+            letter-spacing: 1px;
+        }
+        .player audio {
+            width: 420px;
+            outline: none;
+            border-radius: 12px;
+        }
+        .player audio::-webkit-media-controls-panel {
+            background-color: rgba(255,255,255,0.08);
+        }
+    </style>
+</head>
+<body>
+    <div class="player">
+        <h1>安河桥</h1>
+        <p class="artist">宋冬野</p>
+        <audio controls autoplay>
+            <source src="https://raw.githubusercontent.com/Asaki1220/anheqiao/main/安河桥-宋冬野.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+</body>
+</html>
